@@ -1,6 +1,6 @@
 ### [PrisionNightmares](https://github.com/dandraws21/PrisionNightmares/wiki/Home)
 ## History
-* [MainChar]
+* [MainCharacter](https://github.com/dandraws21/PrisionNightmares/wiki/MainCharacter)
 * [Characters](https://github.com/dandraws21/PrisionNightmares/wiki/Character)
 
 ## Game Mechanincs
